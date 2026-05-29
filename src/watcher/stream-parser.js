@@ -42,7 +42,7 @@ class TaskWatcher {
    * 启动监控
    */
   async start() {
-    const args = ["-p", this.prompt, "--output-format", "stream-json"];
+    const args = ["-p", this.prompt, "--output-format", "stream-json", "--verbose"];
 
     if (this.sessionId) {
       args.push("--resume", this.sessionId);
