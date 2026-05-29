@@ -1,0 +1,26 @@
+{
+  "name": "claude-task-watch",
+  "version": "1.0.0",
+  "description": "Claude Code CLI 任务监控器 — 实时检测任务状态，完成时弹窗通知",
+  "main": "src/monitor.js",
+  "bin": {
+    "claude-watch": "src/monitor.js",
+    "claude-setup-hooks": "setup.js"
+  },
+  "scripts": {
+    "setup": "node setup.js",
+    "test-notify": "node test/test-notify.js",
+    "monitor": "node src/monitor.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "monitor",
+    "notification",
+    "watch"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
